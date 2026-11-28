@@ -1,0 +1,35 @@
+{
+  "descripcion": "Pesos por categoría para calcular la afinidad con cada partido. Cada persona elige un peso de 0 a 3 por categoría antes de responder.",
+  "escala_pesos": {
+    "0": "No me importa (la categoría no cuenta)",
+    "1": "Me importa poco",
+    "2": "Me importa",
+    "3": "Me importa mucho"
+  },
+  "escala_respuestas": {
+    "1": "De acuerdo",
+    "0": "Neutral / no sé (la afirmación no cuenta)",
+    "-1": "En desacuerdo"
+  },
+  "pesos": {
+    "Vivienda": 2,
+    "Pensiones y Mayores": 2,
+    "Empleo y Salarios": 2,
+    "Autónomos y Pymes": 2,
+    "Grandes Empresas e Impuestos": 2,
+    "Sanidad y Educación": 2,
+    "Modelo Territorial y Energía": 2,
+    "Inmigración": 2,
+    "Seguridad y Defensa": 2,
+    "Regeneración Democrática": 2,
+    "Digitalización e IA": 2
+  },
+  "calculo": {
+    "peso_por_afirmacion": "Peso de la categoría dividido por el número de afirmaciones respondidas (1 o -1) en esa categoría, con un mínimo de 2 en el divisor. Una categoría aporta su peso completo con 2 o más respuestas y la mitad si solo tiene una; ninguna pesa más por tener más afirmaciones.",
+    "acuerdo_por_afirmacion": "1 si la respuesta y el valor del partido tienen el mismo signo; 0 si tienen signo contrario. Si el partido tiene valor 0 (parcial, sin mención o solo balance), la afirmación no cuenta en su coincidencia.",
+    "coincidencia": "Suma de (peso x acuerdo) dividida por la suma de los pesos de las afirmaciones respondidas en las que el partido se pronuncia, x 100.",
+    "cobertura": "Suma de los pesos de las afirmaciones respondidas en las que el partido se pronuncia, dividida por la suma de los pesos de todas las afirmaciones respondidas, x 100.",
+    "puntuacion_global": "Suma de (peso x acuerdo) dividida por la suma de los pesos de todas las afirmaciones respondidas, x 100. Es igual a coincidencia x cobertura y es el criterio para ordenar. Trata igual el silencio y el desacuerdo, por eso se muestran también las otras dos columnas.",
+    "aviso_provisional": "Si hay menos de 10 respuestas con opinión, el resultado se marca como provisional."
+  }
+}
